@@ -3,7 +3,7 @@
 import grades
 
 # Student Identity Configuration
-LAST_NAME = " QUINSAYAS"        # Replace with your surname
+LAST_NAME = "QUINSAYAS"        # Replace with your surname
 STUDENT_ID = "TUPM-26-1928"     # Replace with your ID
 
 SEED_DIGIT = int(STUDENT_ID[-1])
@@ -25,5 +25,7 @@ print("=" * 40)
 print(f"Student: {LAST_NAME}")
 print(f"Student ID: {STUDENT_ID}")
 print(f"Generated Scores: {scores}")
-print(f"Average: {round(average,2)})
+print(f"Average: {round(average,2)}")
 print(f"Grade: {grade}")
+print(f"Remark: {remark}")
+print("=" * 40)
